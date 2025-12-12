@@ -10,7 +10,7 @@ with **mana / t(h)amba / gisha** as the core energetic triad.
 
 ---
 
-### **1. Tokens → Roots**
+### **1. [Tokens](https://ukb-dt.github.io/tracy-chapman/) → Roots**
 
 **Entropy → Energy (θ′ → θ)**
 Tokens are the raw sound-streams, random syllables awaiting pattern.
